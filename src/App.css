@@ -1,0 +1,40 @@
+.profile-card {
+    width: 450px;
+    padding: 20px;
+    margin: 50px auto;
+    border: 1px solid gray;
+    border-radius: 10px;
+    background-color: #f5f5f5;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+} 
+.profile-card ul {
+    list-style: none;
+}
+.profile-card h1 {
+    margin-bottom: 5px;
+}
+
+.role {
+    color: gray;
+    margin-top: 0;
+}
+
+.profile-card h3 {
+    text-align: left;
+    margin-top: 25px;
+}
+
+.profile-card p {
+    line-height: 1.6;
+}
+
+.profile-card ul {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+}
+
+.profile-card li {
+    padding: 5px 0;
+}
